@@ -9,3 +9,34 @@ p {
   justify-content: space-around;
   align-items: center;
 }
+.lick a {
+  color: aliceblue;
+  text-decoration: none;
+  margin-left: 35px;
+}
+.boddy {
+  display: flex;
+  margin-left: 120px;
+  justify-content: space-around;
+}
+
+.b1 {
+  background-color: #27ae60;
+  border: #27ae60;
+  width: 143px;
+  height: 42px;
+  color: aliceblue;
+}
+.b2 {
+background-color: #171717;
+  border:  solid 1px #F2F2F2;
+  width: 143px;
+  height: 42px;
+  color: aliceblue;
+}
+img {
+border-radius: 50%;
+width: 340px;
+height: 340px;
+
+}
