@@ -48,5 +48,20 @@ height: 340px;
  height: 136px;
  
 }
+h6 {
+  color: #27ae60;
+  
+}
 
+.skill {
+    text-align: center;
+  margin: auto;
+ width: 745px;
+ height: 136px;
+}
+.my {
+  background-color: #333333;
+  border:solid 1px gray ;
+  
+}
 
